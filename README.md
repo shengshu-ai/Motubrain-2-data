@@ -13,11 +13,19 @@ license_link: README.md
 
 # Motubrain · 具身数据开放计划 / Open Embodied Data
 
+Published by GensPI Technology. This is the first open release in a 1,000-hour open-data plan.
+
+Datasets: https://huggingface.co/datasets/GensPI/Motubrain-Astribot-S1 and https://modelscope.cn/datasets/GensPI/Motubrain-Astribot-S1
+
+Models: https://huggingface.co/collections/GensPI/motubrain-20
+
+Model code: https://github.com/shengshu-ai/Motubrain-2.0/
+
 A fully static build of the open data site: four pages served from this directory with no
 backend, account or websocket. Every figure, document, sample and download is a file here.
 
 Dataset statistics come from the open corpus snapshot in `open-data/overview.json`: 36,688
-interaction episodes, 288.02 hours of video and 179 task topics. ARIO and LeRobot are the same
+interaction episodes, 288.02 hours of video and 179 task topics. MBDF and LeRobot v3 are the same
 batch of data and are counted once; duration is accumulated per episode as frames / FPS, with
 multiple cameras not counted twice, and topics are merged only where the task names are
 identical after collection and robot prefixes are removed. These numbers describe the corpus as

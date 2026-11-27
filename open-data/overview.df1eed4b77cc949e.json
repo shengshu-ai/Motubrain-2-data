@@ -1,5 +1,5 @@
 {
-  "name": "Xingchen Open Dataset",
+  "name": "GensPI Technology",
   "episodes": 36688,
   "hours": 288.01525925925927,
   "with_duration": 36688,
@@ -903,5 +903,5 @@
   ],
   "snapshot_at": "2026-11-26T09:23:57.474678+00:00",
   "topic_method": "去除采集和机器人前缀后的任务名称，按完全相同名称合并；不作语义同义归并。",
-  "duration_method": "按每条记录的帧数 / FPS 累计时长；ARIO 与 LeRobot 是同一批数据，只计一次，多相机不重复累计。"
+  "duration_method": "按每条记录的帧数 / FPS 累计时长；MBDF 与 LeRobot v3 为同一批数据，只计一次，多相机不重复累计。"
 }
