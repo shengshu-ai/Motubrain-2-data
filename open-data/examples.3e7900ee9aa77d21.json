@@ -1,0 +1,3024 @@
+[
+  {
+    "id": "example-01",
+    "name": "碗盘分类入架",
+    "nameEn": "Store bowls and plates on a rack",
+    "category": "物体整理与双臂协作",
+    "categoryEn": "Object organization and bimanual coordination",
+    "object": "碗盘与沥水架",
+    "objectEn": "Bowls, plates and dish rack",
+    "duration": 51.6,
+    "fps": 30.0,
+    "frames": 1548,
+    "poster": "/open-data/media/example-01.db0c29edfff0849d.jpg",
+    "cameras": [
+      {
+        "key": "cam_high",
+        "name": "主视角",
+        "nameEn": "Global view",
+        "url": "/open-data/media/example-01-cam_high.81ba9ae3734890f4.mp4",
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "key": "cam_left_wrist",
+        "name": "左腕视角",
+        "nameEn": "Left wrist view",
+        "url": "/open-data/media/example-01-cam_left_wrist.213cc8a5f5382544.mp4",
+        "width": 640,
+        "height": 360
+      },
+      {
+        "key": "cam_right_wrist",
+        "name": "右腕视角",
+        "nameEn": "Right wrist view",
+        "url": "/open-data/media/example-01-cam_right_wrist.d2d43e914323b271.mp4",
+        "width": 640,
+        "height": 360
+      }
+    ],
+    "captions": [
+      {
+        "scale": "coarse",
+        "text": "Store the bowls and plates on the dish rack.",
+        "start": 0.0,
+        "end": 51.6,
+        "language": "original",
+        "translations": {
+          "zh": "收纳碗盘到沥水架",
+          "en": "Store the bowls and plates on the dish rack."
+        }
+      },
+      {
+        "scale": "medium",
+        "text": "The left arm grasps the pink bowl near the camera side of the table and puts it on the left side of the lower layer of the drain rack.",
+        "start": 0.0,
+        "end": 11.266666666666667,
+        "language": "original",
+        "translations": {
+          "zh": "左臂抓取桌面靠镜头侧的粉碗，放入沥水架下层左侧",
+          "en": "The left arm grasps the pink bowl near the camera side of the table and puts it on the left side of the lower layer of the drain rack."
+        }
+      },
+      {
+        "scale": "medium",
+        "text": "The left arm grasps the pink bowl toward the inner side of the tabletop and stacks it on top of the existing pink bowl on the lower layer of the dish rack.",
+        "start": 11.266666666666667,
+        "end": 19.3,
+        "language": "original",
+        "translations": {
+          "zh": "左臂抓取桌面靠里侧的粉碗，叠放到沥水架下层已有的粉碗上方",
+          "en": "The left arm grasps the pink bowl toward the inner side of the tabletop and stacks it on top of the existing pink bowl on the lower layer of the dish rack."
+        }
+      },
+      {
+        "scale": "medium",
+        "text": "The right arm grasps the white bowl at the far right of the tabletop and places it into the empty spot on the lower right of the dish rack.",
+        "start": 19.3,
+        "end": 28.233333333333334,
+        "language": "original",
+        "translations": {
+          "zh": "右臂抓取桌面最右侧的白碗，放入沥水架下层右侧空位",
+          "en": "The right arm grasps the white bowl at the far right of the tabletop and places it into the empty spot on the lower right of the dish rack."
+        }
+      },
+      {
+        "scale": "medium",
+        "text": "The right arm grasps the white bowl in the middle of the table and stacks it on top of the existing white bowl on the lower layer of the dish rack.",
+        "start": 28.233333333333334,
+        "end": 35.53333333333333,
+        "language": "original",
+        "translations": {
+          "zh": "右臂抓取桌面中部的白碗，叠放到沥水架下层已有的白碗上方",
+          "en": "The right arm grasps the white bowl in the middle of the table and stacks it on top of the existing white bowl on the lower layer of the dish rack."
+        }
+      },
+      {
+        "scale": "medium",
+        "text": "The left arm grasps the gray plate on the table and hands it to the right arm, and the right arm inserts the plate vertically into the upper slot of the dish rack",
+        "start": 35.53333333333333,
+        "end": 51.6,
+        "language": "original",
+        "translations": {
+          "zh": "左臂抓取桌上灰色盘子递给右臂，右臂将盘子竖插到沥水架上层卡槽",
+          "en": "The left arm grasps the gray plate on the table and hands it to the right arm, and the right arm inserts the plate vertically into the upper slot of the dish rack"
+        }
+      },
+      {
+        "scale": "fine",
+        "text": "The left arm reaches toward the pink bowl near the camera side of the tabletop, grasps it securely, and lifts it.",
+        "start": 0.0,
+        "end": 5.766666666666667,
+        "language": "original",
+        "translations": {
+          "zh": "左臂伸向桌面靠镜头侧的粉碗并夹稳抬起",
+          "en": "The left arm reaches toward the pink bowl near the camera side of the tabletop, grasps it securely, and lifts it."
+        }
+      },
+      {
+        "scale": "fine",
+        "text": "The left arm places the pink bowl into the empty space on the left side of the lower tier of the dish rack, then releases.",
+        "start": 5.766666666666667,
+        "end": 11.266666666666667,
+        "language": "original",
+        "translations": {
+          "zh": "左臂将粉碗放到沥水架下层左侧空位后松开",
+          "en": "The left arm places the pink bowl into the empty space on the left side of the lower tier of the dish rack, then releases."
+        }
+      },
+      {
+        "scale": "fine",
+        "text": "The left arm reaches toward the pink bowl on the inner side of the table, grasps it securely, and lifts it.",
+        "start": 11.266666666666667,
+        "end": 15.6,
+        "language": "original",
+        "translations": {
+          "zh": "左臂伸向桌面靠里侧的粉碗并夹稳抬起",
+          "en": "The left arm reaches toward the pink bowl on the inner side of the table, grasps it securely, and lifts it."
+        }
+      },
+      {
+        "scale": "fine",
+        "text": "The left arm stacks the pink bowl on top of the existing pink bowl on the lower layer of the dish rack and releases",
+        "start": 15.6,
+        "end": 19.3,
+        "language": "original",
+        "translations": {
+          "zh": "左臂将粉碗叠放到沥水架下层已有粉碗上方后松开",
+          "en": "The left arm stacks the pink bowl on top of the existing pink bowl on the lower layer of the dish rack and releases"
+        }
+      },
+      {
+        "scale": "fine",
+        "text": "The right arm extends toward the white bowl at the far right of the tabletop, grasps it securely, and lifts it.",
+        "start": 19.3,
+        "end": 23.366666666666667,
+        "language": "original",
+        "translations": {
+          "zh": "右臂伸向桌面最右侧的白碗并夹稳抬起",
+          "en": "The right arm extends toward the white bowl at the far right of the tabletop, grasps it securely, and lifts it."
+        }
+      },
+      {
+        "scale": "fine",
+        "text": "The right arm places the white bowl into the empty space on the right side of the lower layer of the dish rack, then releases.",
+        "start": 23.366666666666667,
+        "end": 28.233333333333334,
+        "language": "original",
+        "translations": {
+          "zh": "右臂将白碗放到沥水架下层右侧空位后松开",
+          "en": "The right arm places the white bowl into the empty space on the right side of the lower layer of the dish rack, then releases."
+        }
+      },
+      {
+        "scale": "fine",
+        "text": "The right arm reaches toward the white bowl in the middle of the tabletop, grasps it securely, and lifts it.",
+        "start": 28.233333333333334,
+        "end": 31.5,
+        "language": "original",
+        "translations": {
+          "zh": "右臂伸向桌面中部的白碗并夹稳抬起",
+          "en": "The right arm reaches toward the white bowl in the middle of the tabletop, grasps it securely, and lifts it."
+        }
+      },
+      {
+        "scale": "fine",
+        "text": "the right arm stacks the white bowl onto the existing white bowl on the lower layer of the dish rack and then releases",
+        "start": 31.5,
+        "end": 35.53333333333333,
+        "language": "original",
+        "translations": {
+          "zh": "右臂将白碗叠放到沥水架下层已有白碗上方后松开",
+          "en": "the right arm stacks the white bowl onto the existing white bowl on the lower layer of the dish rack and then releases"
+        }
+      },
+      {
+        "scale": "fine",
+        "text": "The left arm grasps the edge of the gray plate on the table and lifts it.",
+        "start": 35.53333333333333,
+        "end": 39.43333333333333,
+        "language": "original",
+        "translations": {
+          "zh": "左臂夹住桌上灰色盘子边缘并抬起",
+          "en": "The left arm grasps the edge of the gray plate on the table and lifts it."
+        }
+      },
+      {
+        "scale": "fine",
+        "text": "The left arm hands the gray plate to the right arm; the right arm closes its gripper to receive it, then the left arm releases.",
+        "start": 39.43333333333333,
+        "end": 41.96666666666667,
+        "language": "original",
+        "translations": {
+          "zh": "左臂将灰色盘子递给右臂，右臂合爪接住后左臂松开",
+          "en": "The left arm hands the gray plate to the right arm; the right arm closes its gripper to receive it, then the left arm releases."
+        }
+      },
+      {
+        "scale": "fine",
+        "text": "The right arm stands the gray plate upright and inserts it into the upper slot of the dish rack, then retracts the arm after placing it securely.",
+        "start": 41.96666666666667,
+        "end": 51.6,
+        "language": "original",
+        "translations": {
+          "zh": "右臂将灰色盘子竖起插入沥水架上层卡槽，放稳后收臂",
+          "en": "The right arm stands the gray plate upright and inserts it into the upper slot of the dish rack, then retracts the arm after placing it securely."
+        }
+      }
+    ],
+    "trajectory": [
+      {
+        "time": 0.0,
+        "left": 0.380754,
+        "right": 0.378127,
+        "gripperLeft": -0.178489,
+        "gripperRight": 0.751726
+      },
+      {
+        "time": 0.333333,
+        "left": 0.37737,
+        "right": 0.376194,
+        "gripperLeft": -0.18765,
+        "gripperRight": 0.751726
+      },
+      {
+        "time": 0.666667,
+        "left": 0.376825,
+        "right": 0.374706,
+        "gripperLeft": -0.18765,
+        "gripperRight": 0.751726
+      },
+      {
+        "time": 1.0,
+        "left": 0.377134,
+        "right": 0.375545,
+        "gripperLeft": -0.178489,
+        "gripperRight": 0.751726
+      },
+      {
+        "time": 1.333333,
+        "left": 0.37608,
+        "right": 0.375734,
+        "gripperLeft": -0.178489,
+        "gripperRight": 0.751726
+      },
+      {
+        "time": 1.666667,
+        "left": 0.377387,
+        "right": 0.374267,
+        "gripperLeft": -0.178489,
+        "gripperRight": 0.751726
+      },
+      {
+        "time": 2.0,
+        "left": 0.385341,
+        "right": 0.372407,
+        "gripperLeft": -0.178489,
+        "gripperRight": 0.751726
+      },
+      {
+        "time": 2.333333,
+        "left": 0.396592,
+        "right": 0.374429,
+        "gripperLeft": -0.178489,
+        "gripperRight": 0.751726
+      },
+      {
+        "time": 2.666667,
+        "left": 0.413523,
+        "right": 0.364965,
+        "gripperLeft": -0.178489,
+        "gripperRight": 0.751726
+      },
+      {
+        "time": 3.0,
+        "left": 0.422813,
+        "right": 0.358247,
+        "gripperLeft": -0.178489,
+        "gripperRight": 0.751726
+      },
+      {
+        "time": 3.333333,
+        "left": 0.429033,
+        "right": 0.355212,
+        "gripperLeft": -0.178489,
+        "gripperRight": 0.751726
+      },
+      {
+        "time": 3.666667,
+        "left": 0.43141,
+        "right": 0.358676,
+        "gripperLeft": -0.178489,
+        "gripperRight": 0.751726
+      },
+      {
+        "time": 4.0,
+        "left": 0.43783,
+        "right": 0.355404,
+        "gripperLeft": -0.178489,
+        "gripperRight": 0.751726
+      },
+      {
+        "time": 4.333333,
+        "left": 0.43647,
+        "right": 0.362259,
+        "gripperLeft": -0.178489,
+        "gripperRight": 0.751726
+      },
+      {
+        "time": 4.666667,
+        "left": 0.430859,
+        "right": 0.369417,
+        "gripperLeft": 27.385132,
+        "gripperRight": 0.751726
+      },
+      {
+        "time": 5.0,
+        "left": 0.421724,
+        "right": 0.371814,
+        "gripperLeft": 92.171844,
+        "gripperRight": 0.751726
+      },
+      {
+        "time": 5.333333,
+        "left": 0.416961,
+        "right": 0.37157,
+        "gripperLeft": 92.171844,
+        "gripperRight": 0.751726
+      },
+      {
+        "time": 5.666667,
+        "left": 0.434183,
+        "right": 0.375152,
+        "gripperLeft": 92.171844,
+        "gripperRight": 0.751726
+      },
+      {
+        "time": 6.0,
+        "left": 0.458748,
+        "right": 0.377326,
+        "gripperLeft": 92.171844,
+        "gripperRight": 0.751726
+      },
+      {
+        "time": 6.333333,
+        "left": 0.468974,
+        "right": 0.37634,
+        "gripperLeft": 92.171844,
+        "gripperRight": 0.751726
+      },
+      {
+        "time": 6.666667,
+        "left": 0.480792,
+        "right": 0.375594,
+        "gripperLeft": 92.171844,
+        "gripperRight": 0.751726
+      },
+      {
+        "time": 7.0,
+        "left": 0.507835,
+        "right": 0.370186,
+        "gripperLeft": 92.171844,
+        "gripperRight": 0.751726
+      },
+      {
+        "time": 7.333333,
+        "left": 0.529891,
+        "right": 0.356304,
+        "gripperLeft": 92.171844,
+        "gripperRight": 0.751726
+      },
+      {
+        "time": 7.666667,
+        "left": 0.560074,
+        "right": 0.343806,
+        "gripperLeft": 92.171844,
+        "gripperRight": 0.751726
+      },
+      {
+        "time": 8.0,
+        "left": 0.594019,
+        "right": 0.32557,
+        "gripperLeft": 92.171844,
+        "gripperRight": 0.751726
+      },
+      {
+        "time": 8.333333,
+        "left": 0.623409,
+        "right": 0.314981,
+        "gripperLeft": 92.171844,
+        "gripperRight": 0.751726
+      },
+      {
+        "time": 8.666667,
+        "left": 0.64577,
+        "right": 0.313966,
+        "gripperLeft": 92.171844,
+        "gripperRight": 0.751726
+      },
+      {
+        "time": 9.0,
+        "left": 0.658997,
+        "right": 0.318155,
+        "gripperLeft": 92.171844,
+        "gripperRight": 0.751726
+      },
+      {
+        "time": 9.333333,
+        "left": 0.668922,
+        "right": 0.324832,
+        "gripperLeft": 92.171844,
+        "gripperRight": 0.751726
+      },
+      {
+        "time": 9.666667,
+        "left": 0.670574,
+        "right": 0.324907,
+        "gripperLeft": 68.454468,
+        "gripperRight": 0.751726
+      },
+      {
+        "time": 10.0,
+        "left": 0.666189,
+        "right": 0.328749,
+        "gripperLeft": 0.679056,
+        "gripperRight": 0.751726
+      },
+      {
+        "time": 10.333333,
+        "left": 0.655663,
+        "right": 0.331763,
+        "gripperLeft": -0.050317,
+        "gripperRight": 0.751726
+      },
+      {
+        "time": 10.666667,
+        "left": 0.638101,
+        "right": 0.340631,
+        "gripperLeft": -0.178489,
+        "gripperRight": 0.751726
+      },
+      {
+        "time": 11.0,
+        "left": 0.612586,
+        "right": 0.352886,
+        "gripperLeft": -0.178489,
+        "gripperRight": 0.751726
+      },
+      {
+        "time": 11.333333,
+        "left": 0.587586,
+        "right": 0.364804,
+        "gripperLeft": -0.178489,
+        "gripperRight": 0.751726
+      },
+      {
+        "time": 11.666667,
+        "left": 0.562159,
+        "right": 0.366607,
+        "gripperLeft": -0.178489,
+        "gripperRight": 0.751726
+      },
+      {
+        "time": 12.0,
+        "left": 0.549385,
+        "right": 0.364789,
+        "gripperLeft": -0.178489,
+        "gripperRight": 0.751726
+      },
+      {
+        "time": 12.333333,
+        "left": 0.535685,
+        "right": 0.358622,
+        "gripperLeft": -0.178489,
+        "gripperRight": 0.751726
+      },
+      {
+        "time": 12.666667,
+        "left": 0.531536,
+        "right": 0.356386,
+        "gripperLeft": -0.178489,
+        "gripperRight": 0.751726
+      },
+      {
+        "time": 13.0,
+        "left": 0.533026,
+        "right": 0.348214,
+        "gripperLeft": -0.178489,
+        "gripperRight": 0.751726
+      },
+      {
+        "time": 13.333333,
+        "left": 0.533469,
+        "right": 0.348815,
+        "gripperLeft": -0.178489,
+        "gripperRight": 0.751726
+      },
+      {
+        "time": 13.666667,
+        "left": 0.529406,
+        "right": 0.350558,
+        "gripperLeft": 92.374031,
+        "gripperRight": 0.751726
+      },
+      {
+        "time": 14.0,
+        "left": 0.526011,
+        "right": 0.363828,
+        "gripperLeft": 93.288727,
+        "gripperRight": 0.751726
+      },
+      {
+        "time": 14.333333,
+        "left": 0.5182,
+        "right": 0.372781,
+        "gripperLeft": 93.373772,
+        "gripperRight": 0.751726
+      },
+      {
+        "time": 14.666667,
+        "left": 0.505773,
+        "right": 0.382327,
+        "gripperLeft": 93.373772,
+        "gripperRight": 0.751726
+      },
+      {
+        "time": 15.0,
+        "left": 0.495804,
+        "right": 0.389269,
+        "gripperLeft": 93.373772,
+        "gripperRight": 0.751726
+      },
+      {
+        "time": 15.333333,
+        "left": 0.499278,
+        "right": 0.389958,
+        "gripperLeft": 93.384399,
+        "gripperRight": 0.751726
+      },
+      {
+        "time": 15.666667,
+        "left": 0.510251,
+        "right": 0.389205,
+        "gripperLeft": 93.384399,
+        "gripperRight": 0.751726
+      },
+      {
+        "time": 16.0,
+        "left": 0.535315,
+        "right": 0.390656,
+        "gripperLeft": 93.384399,
+        "gripperRight": 0.751726
+      },
+      {
+        "time": 16.333333,
+        "left": 0.56495,
+        "right": 0.385143,
+        "gripperLeft": 93.384399,
+        "gripperRight": 0.751726
+      },
+      {
+        "time": 16.666667,
+        "left": 0.599598,
+        "right": 0.374911,
+        "gripperLeft": 93.384399,
+        "gripperRight": 0.751726
+      },
+      {
+        "time": 17.0,
+        "left": 0.62776,
+        "right": 0.364046,
+        "gripperLeft": 93.384399,
+        "gripperRight": 0.751726
+      },
+      {
+        "time": 17.333333,
+        "left": 0.644136,
+        "right": 0.360383,
+        "gripperLeft": 93.384399,
+        "gripperRight": 0.751726
+      },
+      {
+        "time": 17.666667,
+        "left": 0.650364,
+        "right": 0.359486,
+        "gripperLeft": 34.635033,
+        "gripperRight": 0.751726
+      },
+      {
+        "time": 18.0,
+        "left": 0.653525,
+        "right": 0.364896,
+        "gripperLeft": 1.023858,
+        "gripperRight": 0.751726
+      },
+      {
+        "time": 18.333333,
+        "left": 0.655057,
+        "right": 0.377421,
+        "gripperLeft": -0.050317,
+        "gripperRight": 0.751726
+      },
+      {
+        "time": 18.666667,
+        "left": 0.634648,
+        "right": 0.385522,
+        "gripperLeft": -0.178489,
+        "gripperRight": 0.751726
+      },
+      {
+        "time": 19.0,
+        "left": 0.598373,
+        "right": 0.38911,
+        "gripperLeft": -0.178489,
+        "gripperRight": 0.751726
+      },
+      {
+        "time": 19.333333,
+        "left": 0.56226,
+        "right": 0.380698,
+        "gripperLeft": -0.178489,
+        "gripperRight": 0.751726
+      },
+      {
+        "time": 19.666667,
+        "left": 0.521515,
+        "right": 0.379171,
+        "gripperLeft": -0.178489,
+        "gripperRight": 0.751726
+      },
+      {
+        "time": 20.0,
+        "left": 0.48413,
+        "right": 0.389382,
+        "gripperLeft": -0.178489,
+        "gripperRight": 0.751726
+      },
+      {
+        "time": 20.333333,
+        "left": 0.462037,
+        "right": 0.404255,
+        "gripperLeft": -0.178489,
+        "gripperRight": 0.751726
+      },
+      {
+        "time": 20.666667,
+        "left": 0.453369,
+        "right": 0.420606,
+        "gripperLeft": -0.178489,
+        "gripperRight": 0.751726
+      },
+      {
+        "time": 21.0,
+        "left": 0.447413,
+        "right": 0.431063,
+        "gripperLeft": -0.178489,
+        "gripperRight": 0.751726
+      },
+      {
+        "time": 21.333333,
+        "left": 0.442696,
+        "right": 0.43855,
+        "gripperLeft": -0.178489,
+        "gripperRight": 0.751726
+      },
+      {
+        "time": 21.666667,
+        "left": 0.440045,
+        "right": 0.441531,
+        "gripperLeft": -0.178489,
+        "gripperRight": 0.751726
+      },
+      {
+        "time": 22.0,
+        "left": 0.437679,
+        "right": 0.449618,
+        "gripperLeft": -0.178489,
+        "gripperRight": 0.751726
+      },
+      {
+        "time": 22.333333,
+        "left": 0.435141,
+        "right": 0.45538,
+        "gripperLeft": -0.178489,
+        "gripperRight": 37.384583
+      },
+      {
+        "time": 22.666667,
+        "left": 0.4373,
+        "right": 0.454128,
+        "gripperLeft": -0.178489,
+        "gripperRight": 93.246201
+      },
+      {
+        "time": 23.0,
+        "left": 0.442796,
+        "right": 0.455139,
+        "gripperLeft": -0.178489,
+        "gripperRight": 93.278091
+      },
+      {
+        "time": 23.333333,
+        "left": 0.451058,
+        "right": 0.457983,
+        "gripperLeft": -0.178489,
+        "gripperRight": 93.320618
+      },
+      {
+        "time": 23.666667,
+        "left": 0.450314,
+        "right": 0.459288,
+        "gripperLeft": -0.178489,
+        "gripperRight": 93.331245
+      },
+      {
+        "time": 24.0,
+        "left": 0.443097,
+        "right": 0.459553,
+        "gripperLeft": -0.178489,
+        "gripperRight": 93.352509
+      },
+      {
+        "time": 24.333333,
+        "left": 0.430612,
+        "right": 0.452751,
+        "gripperLeft": -0.178489,
+        "gripperRight": 93.671402
+      },
+      {
+        "time": 24.666667,
+        "left": 0.424086,
+        "right": 0.46827,
+        "gripperLeft": -0.178489,
+        "gripperRight": 93.692657
+      },
+      {
+        "time": 25.0,
+        "left": 0.417883,
+        "right": 0.501277,
+        "gripperLeft": -0.178489,
+        "gripperRight": 93.703285
+      },
+      {
+        "time": 25.333333,
+        "left": 0.411539,
+        "right": 0.536896,
+        "gripperLeft": -0.178489,
+        "gripperRight": 93.713913
+      },
+      {
+        "time": 25.666667,
+        "left": 0.409578,
+        "right": 0.568522,
+        "gripperLeft": -0.178489,
+        "gripperRight": 93.713913
+      },
+      {
+        "time": 26.0,
+        "left": 0.413033,
+        "right": 0.592026,
+        "gripperLeft": -0.178489,
+        "gripperRight": 93.724533
+      },
+      {
+        "time": 26.333333,
+        "left": 0.415673,
+        "right": 0.603394,
+        "gripperLeft": -0.178489,
+        "gripperRight": 93.724533
+      },
+      {
+        "time": 26.666667,
+        "left": 0.415998,
+        "right": 0.606359,
+        "gripperLeft": -0.178489,
+        "gripperRight": 93.873291
+      },
+      {
+        "time": 27.0,
+        "left": 0.414691,
+        "right": 0.60676,
+        "gripperLeft": -0.178489,
+        "gripperRight": 29.613176
+      },
+      {
+        "time": 27.333333,
+        "left": 0.413959,
+        "right": 0.597961,
+        "gripperLeft": -0.178489,
+        "gripperRight": 1.078203
+      },
+      {
+        "time": 27.666667,
+        "left": 0.417095,
+        "right": 0.586626,
+        "gripperLeft": -0.178489,
+        "gripperRight": 0.742645
+      },
+      {
+        "time": 28.0,
+        "left": 0.419714,
+        "right": 0.563297,
+        "gripperLeft": -0.178489,
+        "gripperRight": 0.742645
+      },
+      {
+        "time": 28.333333,
+        "left": 0.421573,
+        "right": 0.539937,
+        "gripperLeft": -0.178489,
+        "gripperRight": 0.742645
+      },
+      {
+        "time": 28.666667,
+        "left": 0.423952,
+        "right": 0.514619,
+        "gripperLeft": -0.178489,
+        "gripperRight": 0.742645
+      },
+      {
+        "time": 29.0,
+        "left": 0.423291,
+        "right": 0.495382,
+        "gripperLeft": -0.178489,
+        "gripperRight": 0.742645
+      },
+      {
+        "time": 29.333333,
+        "left": 0.420057,
+        "right": 0.480197,
+        "gripperLeft": -0.178489,
+        "gripperRight": 0.742645
+      },
+      {
+        "time": 29.666667,
+        "left": 0.417675,
+        "right": 0.472215,
+        "gripperLeft": -0.178489,
+        "gripperRight": 0.742645
+      },
+      {
+        "time": 30.0,
+        "left": 0.415294,
+        "right": 0.464637,
+        "gripperLeft": -0.178489,
+        "gripperRight": 39.636471
+      },
+      {
+        "time": 30.333333,
+        "left": 0.417212,
+        "right": 0.455985,
+        "gripperLeft": -0.178489,
+        "gripperRight": 94.457436
+      },
+      {
+        "time": 30.666667,
+        "left": 0.420889,
+        "right": 0.454823,
+        "gripperLeft": -0.178489,
+        "gripperRight": 94.457436
+      },
+      {
+        "time": 31.0,
+        "left": 0.421401,
+        "right": 0.460164,
+        "gripperLeft": -0.178489,
+        "gripperRight": 94.457436
+      },
+      {
+        "time": 31.333333,
+        "left": 0.423299,
+        "right": 0.469584,
+        "gripperLeft": -0.178489,
+        "gripperRight": 94.457436
+      },
+      {
+        "time": 31.666667,
+        "left": 0.426686,
+        "right": 0.4741,
+        "gripperLeft": -0.178489,
+        "gripperRight": 94.457436
+      },
+      {
+        "time": 32.0,
+        "left": 0.428264,
+        "right": 0.488966,
+        "gripperLeft": -0.178489,
+        "gripperRight": 94.457436
+      },
+      {
+        "time": 32.333333,
+        "left": 0.427019,
+        "right": 0.521667,
+        "gripperLeft": -0.178489,
+        "gripperRight": 94.457436
+      },
+      {
+        "time": 32.666667,
+        "left": 0.42611,
+        "right": 0.553959,
+        "gripperLeft": -0.178489,
+        "gripperRight": 94.457436
+      },
+      {
+        "time": 33.0,
+        "left": 0.424039,
+        "right": 0.575533,
+        "gripperLeft": -0.178489,
+        "gripperRight": 94.457436
+      },
+      {
+        "time": 33.333333,
+        "left": 0.422444,
+        "right": 0.586631,
+        "gripperLeft": -0.178489,
+        "gripperRight": 94.457436
+      },
+      {
+        "time": 33.666667,
+        "left": 0.418821,
+        "right": 0.586162,
+        "gripperLeft": -0.178489,
+        "gripperRight": 77.008102
+      },
+      {
+        "time": 34.0,
+        "left": 0.419299,
+        "right": 0.577095,
+        "gripperLeft": -0.178489,
+        "gripperRight": 1.989545
+      },
+      {
+        "time": 34.333333,
+        "left": 0.419653,
+        "right": 0.561809,
+        "gripperLeft": -0.178489,
+        "gripperRight": 0.333228
+      },
+      {
+        "time": 34.666667,
+        "left": 0.416565,
+        "right": 0.545035,
+        "gripperLeft": -0.178489,
+        "gripperRight": 0.187283
+      },
+      {
+        "time": 35.0,
+        "left": 0.419852,
+        "right": 0.522402,
+        "gripperLeft": -0.178489,
+        "gripperRight": 0.187283
+      },
+      {
+        "time": 35.333333,
+        "left": 0.425737,
+        "right": 0.504583,
+        "gripperLeft": -0.178489,
+        "gripperRight": 0.187283
+      },
+      {
+        "time": 35.666667,
+        "left": 0.428609,
+        "right": 0.493513,
+        "gripperLeft": -0.178489,
+        "gripperRight": 0.187283
+      },
+      {
+        "time": 36.0,
+        "left": 0.434864,
+        "right": 0.47825,
+        "gripperLeft": -0.178489,
+        "gripperRight": 0.187283
+      },
+      {
+        "time": 36.333333,
+        "left": 0.449075,
+        "right": 0.45948,
+        "gripperLeft": -0.178489,
+        "gripperRight": 0.187283
+      },
+      {
+        "time": 36.666667,
+        "left": 0.473303,
+        "right": 0.453207,
+        "gripperLeft": -0.178489,
+        "gripperRight": 0.187283
+      },
+      {
+        "time": 37.0,
+        "left": 0.501273,
+        "right": 0.457687,
+        "gripperLeft": -0.178489,
+        "gripperRight": 0.187283
+      },
+      {
+        "time": 37.333333,
+        "left": 0.509327,
+        "right": 0.456428,
+        "gripperLeft": -0.178489,
+        "gripperRight": 0.187283
+      },
+      {
+        "time": 37.666667,
+        "left": 0.507042,
+        "right": 0.464729,
+        "gripperLeft": 90.968727,
+        "gripperRight": 0.187283
+      },
+      {
+        "time": 38.0,
+        "left": 0.492637,
+        "right": 0.463772,
+        "gripperLeft": 93.650146,
+        "gripperRight": 0.187283
+      },
+      {
+        "time": 38.333333,
+        "left": 0.474991,
+        "right": 0.457885,
+        "gripperLeft": 94.797096,
+        "gripperRight": 0.187283
+      },
+      {
+        "time": 38.666667,
+        "left": 0.459297,
+        "right": 0.456221,
+        "gripperLeft": 94.977486,
+        "gripperRight": 0.187283
+      },
+      {
+        "time": 39.0,
+        "left": 0.44475,
+        "right": 0.453376,
+        "gripperLeft": 94.977486,
+        "gripperRight": 0.187283
+      },
+      {
+        "time": 39.333333,
+        "left": 0.446689,
+        "right": 0.442474,
+        "gripperLeft": 94.977486,
+        "gripperRight": 0.187283
+      },
+      {
+        "time": 39.666667,
+        "left": 0.447291,
+        "right": 0.423622,
+        "gripperLeft": 94.977486,
+        "gripperRight": 0.187283
+      },
+      {
+        "time": 40.0,
+        "left": 0.440258,
+        "right": 0.421804,
+        "gripperLeft": 94.988091,
+        "gripperRight": 0.187283
+      },
+      {
+        "time": 40.333333,
+        "left": 0.435751,
+        "right": 0.419495,
+        "gripperLeft": 94.988091,
+        "gripperRight": 0.187283
+      },
+      {
+        "time": 40.666667,
+        "left": 0.43323,
+        "right": 0.411149,
+        "gripperLeft": 94.988091,
+        "gripperRight": 41.585987
+      },
+      {
+        "time": 41.0,
+        "left": 0.431853,
+        "right": 0.404697,
+        "gripperLeft": 95.083572,
+        "gripperRight": 87.462395
+      },
+      {
+        "time": 41.333333,
+        "left": 0.430319,
+        "right": 0.403736,
+        "gripperLeft": 7.670343,
+        "gripperRight": 87.473061
+      },
+      {
+        "time": 41.666667,
+        "left": 0.419097,
+        "right": 0.402484,
+        "gripperLeft": 1.385708,
+        "gripperRight": 87.473061
+      },
+      {
+        "time": 42.0,
+        "left": 0.404279,
+        "right": 0.413219,
+        "gripperLeft": 0.141633,
+        "gripperRight": 87.483719
+      },
+      {
+        "time": 42.333333,
+        "left": 0.398334,
+        "right": 0.415498,
+        "gripperLeft": -0.18765,
+        "gripperRight": 87.483719
+      },
+      {
+        "time": 42.666667,
+        "left": 0.400117,
+        "right": 0.416354,
+        "gripperLeft": -0.18765,
+        "gripperRight": 87.483719
+      },
+      {
+        "time": 43.0,
+        "left": 0.397867,
+        "right": 0.4235,
+        "gripperLeft": -0.18765,
+        "gripperRight": 87.483719
+      },
+      {
+        "time": 43.333333,
+        "left": 0.402959,
+        "right": 0.430625,
+        "gripperLeft": -0.18765,
+        "gripperRight": 87.483719
+      },
+      {
+        "time": 43.666667,
+        "left": 0.412547,
+        "right": 0.463516,
+        "gripperLeft": -0.18765,
+        "gripperRight": 87.483719
+      },
+      {
+        "time": 44.0,
+        "left": 0.410509,
+        "right": 0.508861,
+        "gripperLeft": -0.18765,
+        "gripperRight": 87.483719
+      },
+      {
+        "time": 44.333333,
+        "left": 0.410743,
+        "right": 0.547915,
+        "gripperLeft": -0.18765,
+        "gripperRight": 87.483719
+      },
+      {
+        "time": 44.666667,
+        "left": 0.411452,
+        "right": 0.578759,
+        "gripperLeft": -0.18765,
+        "gripperRight": 87.483719
+      },
+      {
+        "time": 45.0,
+        "left": 0.403058,
+        "right": 0.599819,
+        "gripperLeft": -0.18765,
+        "gripperRight": 87.483719
+      },
+      {
+        "time": 45.333333,
+        "left": 0.396622,
+        "right": 0.609902,
+        "gripperLeft": -0.18765,
+        "gripperRight": 87.494377
+      },
+      {
+        "time": 45.666667,
+        "left": 0.398271,
+        "right": 0.613917,
+        "gripperLeft": -0.18765,
+        "gripperRight": 87.494377
+      },
+      {
+        "time": 46.0,
+        "left": 0.399402,
+        "right": 0.617508,
+        "gripperLeft": -0.178489,
+        "gripperRight": 87.505035
+      },
+      {
+        "time": 46.333333,
+        "left": 0.400358,
+        "right": 0.620425,
+        "gripperLeft": -0.178489,
+        "gripperRight": 87.643616
+      },
+      {
+        "time": 46.666667,
+        "left": 0.401011,
+        "right": 0.616453,
+        "gripperLeft": -0.178489,
+        "gripperRight": 7.591364
+      },
+      {
+        "time": 47.0,
+        "left": 0.405137,
+        "right": 0.609886,
+        "gripperLeft": -0.178489,
+        "gripperRight": 2.01652
+      },
+      {
+        "time": 47.333333,
+        "left": 0.409585,
+        "right": 0.59235,
+        "gripperLeft": -0.18765,
+        "gripperRight": 1.466981
+      },
+      {
+        "time": 47.666667,
+        "left": 0.418559,
+        "right": 0.555091,
+        "gripperLeft": -0.178489,
+        "gripperRight": 0.79712
+      },
+      {
+        "time": 48.0,
+        "left": 0.422777,
+        "right": 0.520455,
+        "gripperLeft": -0.18765,
+        "gripperRight": 0.769886
+      },
+      {
+        "time": 48.333333,
+        "left": 0.425752,
+        "right": 0.496459,
+        "gripperLeft": -0.18765,
+        "gripperRight": 0.769886
+      },
+      {
+        "time": 48.666667,
+        "left": 0.42902,
+        "right": 0.477344,
+        "gripperLeft": -0.18765,
+        "gripperRight": 0.769886
+      },
+      {
+        "time": 49.0,
+        "left": 0.432699,
+        "right": 0.464087,
+        "gripperLeft": -0.18765,
+        "gripperRight": 0.769886
+      },
+      {
+        "time": 49.333333,
+        "left": 0.437113,
+        "right": 0.458736,
+        "gripperLeft": -0.18765,
+        "gripperRight": 0.769886
+      },
+      {
+        "time": 49.666667,
+        "left": 0.443435,
+        "right": 0.45472,
+        "gripperLeft": -0.18765,
+        "gripperRight": 0.769886
+      },
+      {
+        "time": 50.0,
+        "left": 0.447689,
+        "right": 0.450487,
+        "gripperLeft": -0.18765,
+        "gripperRight": 0.769886
+      },
+      {
+        "time": 50.333333,
+        "left": 0.447017,
+        "right": 0.449448,
+        "gripperLeft": -0.178489,
+        "gripperRight": 0.769886
+      },
+      {
+        "time": 50.666667,
+        "left": 0.447115,
+        "right": 0.449578,
+        "gripperLeft": -0.178489,
+        "gripperRight": 0.769886
+      },
+      {
+        "time": 51.0,
+        "left": 0.44705,
+        "right": 0.449503,
+        "gripperLeft": -0.178489,
+        "gripperRight": 0.769886
+      },
+      {
+        "time": 51.333333,
+        "left": 0.446657,
+        "right": 0.44909,
+        "gripperLeft": -0.18765,
+        "gripperRight": 0.769886
+      },
+      {
+        "time": 51.566667,
+        "left": 0.446686,
+        "right": 0.449109,
+        "gripperLeft": -0.18765,
+        "gripperRight": 0.769886
+      }
+    ]
+  },
+  {
+    "id": "example-02",
+    "name": "归拢碗具与桌面擦拭",
+    "nameEn": "Collect bowls and wipe the tabletop",
+    "category": "双臂协作与清洁",
+    "categoryEn": "Bimanual coordination and cleaning",
+    "object": "碗具、擦布与桌面",
+    "objectEn": "Bowls, cloth and tabletop",
+    "duration": 36.46666666666667,
+    "fps": 30.0,
+    "frames": 1094,
+    "poster": "/open-data/media/example-02.16f0f91754cab820.jpg",
+    "cameras": [
+      {
+        "key": "cam_high",
+        "name": "主视角",
+        "nameEn": "Global view",
+        "url": "/open-data/media/example-02-cam_high.7e8b4b49625effef.mp4",
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "key": "cam_left_wrist",
+        "name": "左腕视角",
+        "nameEn": "Left wrist view",
+        "url": "/open-data/media/example-02-cam_left_wrist.ff87a1d5906d0650.mp4",
+        "width": 640,
+        "height": 360
+      },
+      {
+        "key": "cam_right_wrist",
+        "name": "右腕视角",
+        "nameEn": "Right wrist view",
+        "url": "/open-data/media/example-02-cam_right_wrist.59f310c08b535130.mp4",
+        "width": 640,
+        "height": 360
+      }
+    ],
+    "captions": [
+      {
+        "scale": "coarse",
+        "text": "Collect the bowls and wipe the tabletop.",
+        "start": 0.0,
+        "end": 36.46666666666667,
+        "language": "original",
+        "translations": {
+          "zh": "收碗并擦拭桌面",
+          "en": "Collect the bowls and wipe the tabletop."
+        }
+      },
+      {
+        "scale": "medium",
+        "text": "The left arm grasps the white bowl on the left side of the table, moves it to the left edge of the table, and puts it down",
+        "start": 0.0,
+        "end": 5.566666666666666,
+        "language": "original",
+        "translations": {
+          "zh": "左臂抓取桌面左侧白碗，移到桌子左边缘放下",
+          "en": "The left arm grasps the white bowl on the left side of the table, moves it to the left edge of the table, and puts it down"
+        }
+      },
+      {
+        "scale": "medium",
+        "text": "The left arm grasps the pink bowl on the upper side of the tabletop and stacks it on top of the white bowl already placed at the left edge.",
+        "start": 5.566666666666666,
+        "end": 12.066666666666666,
+        "language": "original",
+        "translations": {
+          "zh": "左臂抓取桌面上侧粉碗，叠放到左边缘已放好的白碗上方",
+          "en": "The left arm grasps the pink bowl on the upper side of the tabletop and stacks it on top of the white bowl already placed at the left edge."
+        }
+      },
+      {
+        "scale": "medium",
+        "text": "The right arm grasps the black cloth on the right side of the tabletop, wipes the water stains on the tabletop back and forth, then places the cloth on the right side of the tabletop.",
+        "start": 12.066666666666666,
+        "end": 36.46666666666667,
+        "language": "original",
+        "translations": {
+          "zh": "右臂抓取桌面右侧黑布，来回擦拭桌面水渍后把布放在桌面右侧",
+          "en": "The right arm grasps the black cloth on the right side of the tabletop, wipes the water stains on the tabletop back and forth, then places the cloth on the right side of the tabletop."
+        }
+      },
+      {
+        "scale": "fine",
+        "text": "The left arm reaches toward the white bowl on the left side of the table and grasps the bowl rim securely.",
+        "start": 0.0,
+        "end": 2.933333333333333,
+        "language": "original",
+        "translations": {
+          "zh": "左臂伸向桌面左侧白碗并夹稳碗沿",
+          "en": "The left arm reaches toward the white bowl on the left side of the table and grasps the bowl rim securely."
+        }
+      },
+      {
+        "scale": "fine",
+        "text": "The left arm moves the white bowl to the left edge of the table, sets it down, and releases the gripper.",
+        "start": 2.933333333333333,
+        "end": 5.566666666666666,
+        "language": "original",
+        "translations": {
+          "zh": "左臂将白碗移到桌子左边缘放下并松爪",
+          "en": "The left arm moves the white bowl to the left edge of the table, sets it down, and releases the gripper."
+        }
+      },
+      {
+        "scale": "fine",
+        "text": "The left arm reaches toward the pink bowl on the upper side of the tabletop, grasps it securely, and lifts it",
+        "start": 5.566666666666666,
+        "end": 8.766666666666667,
+        "language": "original",
+        "translations": {
+          "zh": "左臂伸向桌面上侧粉碗并夹稳抬起",
+          "en": "The left arm reaches toward the pink bowl on the upper side of the tabletop, grasps it securely, and lifts it"
+        }
+      },
+      {
+        "scale": "fine",
+        "text": "The left arm stacks the pink bowl on top of the white bowl already placed at the left edge, then releases",
+        "start": 8.766666666666667,
+        "end": 12.066666666666666,
+        "language": "original",
+        "translations": {
+          "zh": "左臂将粉碗叠放到左边缘已放好的白碗上方后松开",
+          "en": "The left arm stacks the pink bowl on top of the white bowl already placed at the left edge, then releases"
+        }
+      },
+      {
+        "scale": "fine",
+        "text": "The right arm reaches toward the black cloth on the right side of the tabletop and grasps it.",
+        "start": 12.066666666666666,
+        "end": 15.266666666666667,
+        "language": "original",
+        "translations": {
+          "zh": "右臂伸向桌面右侧黑布并夹住",
+          "en": "The right arm reaches toward the black cloth on the right side of the tabletop and grasps it."
+        }
+      },
+      {
+        "scale": "fine",
+        "text": "The right arm presses the black cloth and wipes the water stains back and forth on the table.",
+        "start": 15.266666666666667,
+        "end": 35.0,
+        "language": "original",
+        "translations": {
+          "zh": "右臂按住黑布在桌面上来回擦拭水渍",
+          "en": "The right arm presses the black cloth and wipes the water stains back and forth on the table."
+        }
+      },
+      {
+        "scale": "fine",
+        "text": "The right arm places the black cloth on the right side of the tabletop, releases the gripper, and retracts.",
+        "start": 35.0,
+        "end": 36.46666666666667,
+        "language": "original",
+        "translations": {
+          "zh": "右臂将黑布放在桌面右侧并松爪收回",
+          "en": "The right arm places the black cloth on the right side of the tabletop, releases the gripper, and retracts."
+        }
+      }
+    ],
+    "trajectory": [
+      {
+        "time": 0.0,
+        "left": 0.456211,
+        "right": 0.377463,
+        "gripperLeft": -0.169328,
+        "gripperRight": -0.105228
+      },
+      {
+        "time": 0.333333,
+        "left": 0.475841,
+        "right": 0.372988,
+        "gripperLeft": -0.178489,
+        "gripperRight": -0.114382
+      },
+      {
+        "time": 0.666667,
+        "left": 0.505651,
+        "right": 0.370936,
+        "gripperLeft": -0.169328,
+        "gripperRight": -0.114382
+      },
+      {
+        "time": 1.0,
+        "left": 0.54056,
+        "right": 0.360882,
+        "gripperLeft": -0.169328,
+        "gripperRight": -0.114382
+      },
+      {
+        "time": 1.333333,
+        "left": 0.568982,
+        "right": 0.352825,
+        "gripperLeft": -0.178489,
+        "gripperRight": -0.114382
+      },
+      {
+        "time": 1.666667,
+        "left": 0.58902,
+        "right": 0.350078,
+        "gripperLeft": -0.178489,
+        "gripperRight": -0.114382
+      },
+      {
+        "time": 2.0,
+        "left": 0.605997,
+        "right": 0.347827,
+        "gripperLeft": -0.178489,
+        "gripperRight": -0.114382
+      },
+      {
+        "time": 2.333333,
+        "left": 0.60646,
+        "right": 0.351844,
+        "gripperLeft": 6.660057,
+        "gripperRight": -0.114382
+      },
+      {
+        "time": 2.666667,
+        "left": 0.600422,
+        "right": 0.354167,
+        "gripperLeft": 86.012779,
+        "gripperRight": -0.114382
+      },
+      {
+        "time": 3.0,
+        "left": 0.594443,
+        "right": 0.367287,
+        "gripperLeft": 91.245628,
+        "gripperRight": -0.114382
+      },
+      {
+        "time": 3.333333,
+        "left": 0.553852,
+        "right": 0.376365,
+        "gripperLeft": 91.245628,
+        "gripperRight": -0.114382
+      },
+      {
+        "time": 3.666667,
+        "left": 0.510486,
+        "right": 0.389405,
+        "gripperLeft": 91.245628,
+        "gripperRight": -0.114382
+      },
+      {
+        "time": 4.0,
+        "left": 0.492709,
+        "right": 0.377913,
+        "gripperLeft": 91.256279,
+        "gripperRight": -0.114382
+      },
+      {
+        "time": 4.333333,
+        "left": 0.488887,
+        "right": 0.376335,
+        "gripperLeft": 91.256279,
+        "gripperRight": -0.114382
+      },
+      {
+        "time": 4.666667,
+        "left": 0.48982,
+        "right": 0.376402,
+        "gripperLeft": 89.690216,
+        "gripperRight": -0.114382
+      },
+      {
+        "time": 5.0,
+        "left": 0.505896,
+        "right": 0.375573,
+        "gripperLeft": 3.064829,
+        "gripperRight": -0.114382
+      },
+      {
+        "time": 5.333333,
+        "left": 0.539192,
+        "right": 0.372917,
+        "gripperLeft": 0.46987,
+        "gripperRight": -0.114382
+      },
+      {
+        "time": 5.666667,
+        "left": 0.587236,
+        "right": 0.362699,
+        "gripperLeft": -0.004582,
+        "gripperRight": -0.114382
+      },
+      {
+        "time": 6.0,
+        "left": 0.614415,
+        "right": 0.361067,
+        "gripperLeft": -0.178489,
+        "gripperRight": -0.114382
+      },
+      {
+        "time": 6.333333,
+        "left": 0.650757,
+        "right": 0.359527,
+        "gripperLeft": -0.178489,
+        "gripperRight": -0.114382
+      },
+      {
+        "time": 6.666667,
+        "left": 0.687089,
+        "right": 0.357246,
+        "gripperLeft": -0.178489,
+        "gripperRight": -0.114382
+      },
+      {
+        "time": 7.0,
+        "left": 0.707991,
+        "right": 0.358088,
+        "gripperLeft": -0.178489,
+        "gripperRight": -0.114382
+      },
+      {
+        "time": 7.333333,
+        "left": 0.71906,
+        "right": 0.359,
+        "gripperLeft": -0.178489,
+        "gripperRight": -0.114382
+      },
+      {
+        "time": 7.666667,
+        "left": 0.726525,
+        "right": 0.360365,
+        "gripperLeft": -0.178489,
+        "gripperRight": -0.114382
+      },
+      {
+        "time": 8.0,
+        "left": 0.723421,
+        "right": 0.36028,
+        "gripperLeft": 3.795634,
+        "gripperRight": -0.114382
+      },
+      {
+        "time": 8.333333,
+        "left": 0.70921,
+        "right": 0.362876,
+        "gripperLeft": 92.554901,
+        "gripperRight": -0.114382
+      },
+      {
+        "time": 8.666667,
+        "left": 0.657668,
+        "right": 0.37361,
+        "gripperLeft": 93.448181,
+        "gripperRight": -0.114382
+      },
+      {
+        "time": 9.0,
+        "left": 0.595336,
+        "right": 0.383185,
+        "gripperLeft": 93.735161,
+        "gripperRight": -0.114382
+      },
+      {
+        "time": 9.333333,
+        "left": 0.529408,
+        "right": 0.395191,
+        "gripperLeft": 93.79892,
+        "gripperRight": -0.114382
+      },
+      {
+        "time": 9.666667,
+        "left": 0.491584,
+        "right": 0.395333,
+        "gripperLeft": 93.852043,
+        "gripperRight": -0.114382
+      },
+      {
+        "time": 10.0,
+        "left": 0.462919,
+        "right": 0.397865,
+        "gripperLeft": 93.852043,
+        "gripperRight": -0.114382
+      },
+      {
+        "time": 10.333333,
+        "left": 0.462667,
+        "right": 0.39992,
+        "gripperLeft": 93.852043,
+        "gripperRight": -0.114382
+      },
+      {
+        "time": 10.666667,
+        "left": 0.463495,
+        "right": 0.398866,
+        "gripperLeft": 93.862663,
+        "gripperRight": -0.114382
+      },
+      {
+        "time": 11.0,
+        "left": 0.468451,
+        "right": 0.399722,
+        "gripperLeft": 93.862663,
+        "gripperRight": -0.114382
+      },
+      {
+        "time": 11.333333,
+        "left": 0.46635,
+        "right": 0.399642,
+        "gripperLeft": 93.873291,
+        "gripperRight": -0.114382
+      },
+      {
+        "time": 11.666667,
+        "left": 0.465707,
+        "right": 0.396612,
+        "gripperLeft": 8.38061,
+        "gripperRight": -0.114382
+      },
+      {
+        "time": 12.0,
+        "left": 0.461205,
+        "right": 0.390723,
+        "gripperLeft": 1.548202,
+        "gripperRight": -0.114382
+      },
+      {
+        "time": 12.333333,
+        "left": 0.469851,
+        "right": 0.394455,
+        "gripperLeft": 0.19641,
+        "gripperRight": -0.114382
+      },
+      {
+        "time": 12.666667,
+        "left": 0.462489,
+        "right": 0.418267,
+        "gripperLeft": -0.178489,
+        "gripperRight": -0.114382
+      },
+      {
+        "time": 13.0,
+        "left": 0.463022,
+        "right": 0.436865,
+        "gripperLeft": -0.178489,
+        "gripperRight": -0.105228
+      },
+      {
+        "time": 13.333333,
+        "left": 0.464414,
+        "right": 0.447213,
+        "gripperLeft": -0.178489,
+        "gripperRight": -0.105228
+      },
+      {
+        "time": 13.666667,
+        "left": 0.465119,
+        "right": 0.459386,
+        "gripperLeft": -0.178489,
+        "gripperRight": 3.644362
+      },
+      {
+        "time": 14.0,
+        "left": 0.464307,
+        "right": 0.463204,
+        "gripperLeft": -0.178489,
+        "gripperRight": 18.144844
+      },
+      {
+        "time": 14.333333,
+        "left": 0.465585,
+        "right": 0.465338,
+        "gripperLeft": -0.178489,
+        "gripperRight": 36.984779
+      },
+      {
+        "time": 14.666667,
+        "left": 0.463176,
+        "right": 0.46273,
+        "gripperLeft": -0.178489,
+        "gripperRight": 90.489372
+      },
+      {
+        "time": 15.0,
+        "left": 0.461901,
+        "right": 0.444956,
+        "gripperLeft": -0.178489,
+        "gripperRight": 90.478722
+      },
+      {
+        "time": 15.333333,
+        "left": 0.45785,
+        "right": 0.458316,
+        "gripperLeft": -0.178489,
+        "gripperRight": 90.478722
+      },
+      {
+        "time": 15.666667,
+        "left": 0.464025,
+        "right": 0.478412,
+        "gripperLeft": -0.178489,
+        "gripperRight": 90.478722
+      },
+      {
+        "time": 16.0,
+        "left": 0.470516,
+        "right": 0.550416,
+        "gripperLeft": -0.178489,
+        "gripperRight": 90.468071
+      },
+      {
+        "time": 16.333333,
+        "left": 0.467822,
+        "right": 0.58982,
+        "gripperLeft": -0.178489,
+        "gripperRight": 90.468071
+      },
+      {
+        "time": 16.666667,
+        "left": 0.467301,
+        "right": 0.578219,
+        "gripperLeft": -0.178489,
+        "gripperRight": 90.468071
+      },
+      {
+        "time": 17.0,
+        "left": 0.469906,
+        "right": 0.527541,
+        "gripperLeft": -0.178489,
+        "gripperRight": 90.468071
+      },
+      {
+        "time": 17.333333,
+        "left": 0.474464,
+        "right": 0.457132,
+        "gripperLeft": -0.178489,
+        "gripperRight": 90.468071
+      },
+      {
+        "time": 17.666667,
+        "left": 0.469583,
+        "right": 0.449729,
+        "gripperLeft": -0.178489,
+        "gripperRight": 90.468071
+      },
+      {
+        "time": 18.0,
+        "left": 0.462177,
+        "right": 0.456058,
+        "gripperLeft": -0.178489,
+        "gripperRight": 90.468071
+      },
+      {
+        "time": 18.333333,
+        "left": 0.463716,
+        "right": 0.529079,
+        "gripperLeft": -0.178489,
+        "gripperRight": 90.468071
+      },
+      {
+        "time": 18.666667,
+        "left": 0.466398,
+        "right": 0.55153,
+        "gripperLeft": -0.178489,
+        "gripperRight": 90.468071
+      },
+      {
+        "time": 19.0,
+        "left": 0.464407,
+        "right": 0.448487,
+        "gripperLeft": -0.178489,
+        "gripperRight": 90.468071
+      },
+      {
+        "time": 19.333333,
+        "left": 0.470312,
+        "right": 0.449881,
+        "gripperLeft": -0.178489,
+        "gripperRight": 90.468071
+      },
+      {
+        "time": 19.666667,
+        "left": 0.477164,
+        "right": 0.458482,
+        "gripperLeft": -0.178489,
+        "gripperRight": 90.468071
+      },
+      {
+        "time": 20.0,
+        "left": 0.468562,
+        "right": 0.533324,
+        "gripperLeft": -0.178489,
+        "gripperRight": 90.468071
+      },
+      {
+        "time": 20.333333,
+        "left": 0.459763,
+        "right": 0.499741,
+        "gripperLeft": -0.178489,
+        "gripperRight": 90.468071
+      },
+      {
+        "time": 20.666667,
+        "left": 0.467692,
+        "right": 0.517531,
+        "gripperLeft": -0.178489,
+        "gripperRight": 90.468071
+      },
+      {
+        "time": 21.0,
+        "left": 0.470919,
+        "right": 0.615647,
+        "gripperLeft": -0.178489,
+        "gripperRight": 90.468071
+      },
+      {
+        "time": 21.333333,
+        "left": 0.466163,
+        "right": 0.656744,
+        "gripperLeft": -0.178489,
+        "gripperRight": 90.468071
+      },
+      {
+        "time": 21.666667,
+        "left": 0.466353,
+        "right": 0.496942,
+        "gripperLeft": -0.178489,
+        "gripperRight": 90.468071
+      },
+      {
+        "time": 22.0,
+        "left": 0.470027,
+        "right": 0.603236,
+        "gripperLeft": -0.178489,
+        "gripperRight": 90.468071
+      },
+      {
+        "time": 22.333333,
+        "left": 0.471035,
+        "right": 0.729017,
+        "gripperLeft": -0.178489,
+        "gripperRight": 90.468071
+      },
+      {
+        "time": 22.666667,
+        "left": 0.469262,
+        "right": 0.63527,
+        "gripperLeft": -0.178489,
+        "gripperRight": 90.468071
+      },
+      {
+        "time": 23.0,
+        "left": 0.462298,
+        "right": 0.479993,
+        "gripperLeft": -0.178489,
+        "gripperRight": 90.468071
+      },
+      {
+        "time": 23.333333,
+        "left": 0.467856,
+        "right": 0.618248,
+        "gripperLeft": -0.178489,
+        "gripperRight": 90.468071
+      },
+      {
+        "time": 23.666667,
+        "left": 0.467484,
+        "right": 0.741151,
+        "gripperLeft": -0.178489,
+        "gripperRight": 90.468071
+      },
+      {
+        "time": 24.0,
+        "left": 0.479831,
+        "right": 0.64237,
+        "gripperLeft": -0.178489,
+        "gripperRight": 90.468071
+      },
+      {
+        "time": 24.333333,
+        "left": 0.477267,
+        "right": 0.481296,
+        "gripperLeft": -0.178489,
+        "gripperRight": 90.468071
+      },
+      {
+        "time": 24.666667,
+        "left": 0.480744,
+        "right": 0.619456,
+        "gripperLeft": -0.178489,
+        "gripperRight": 90.468071
+      },
+      {
+        "time": 25.0,
+        "left": 0.475152,
+        "right": 0.577624,
+        "gripperLeft": -0.178489,
+        "gripperRight": 90.468071
+      },
+      {
+        "time": 25.333333,
+        "left": 0.481385,
+        "right": 0.434512,
+        "gripperLeft": -0.178489,
+        "gripperRight": 90.468071
+      },
+      {
+        "time": 25.666667,
+        "left": 0.473555,
+        "right": 0.38112,
+        "gripperLeft": -0.178489,
+        "gripperRight": 90.468071
+      },
+      {
+        "time": 26.0,
+        "left": 0.476987,
+        "right": 0.403748,
+        "gripperLeft": -0.178489,
+        "gripperRight": 90.468071
+      },
+      {
+        "time": 26.333333,
+        "left": 0.479603,
+        "right": 0.39759,
+        "gripperLeft": -0.178489,
+        "gripperRight": 90.468071
+      },
+      {
+        "time": 26.666667,
+        "left": 0.484372,
+        "right": 0.42502,
+        "gripperLeft": -0.178489,
+        "gripperRight": 90.468071
+      },
+      {
+        "time": 27.0,
+        "left": 0.481829,
+        "right": 0.497394,
+        "gripperLeft": -0.178489,
+        "gripperRight": 90.468071
+      },
+      {
+        "time": 27.333333,
+        "left": 0.479956,
+        "right": 0.466229,
+        "gripperLeft": -0.178489,
+        "gripperRight": 90.468071
+      },
+      {
+        "time": 27.666667,
+        "left": 0.48277,
+        "right": 0.537131,
+        "gripperLeft": -0.178489,
+        "gripperRight": 90.468071
+      },
+      {
+        "time": 28.0,
+        "left": 0.478607,
+        "right": 0.58411,
+        "gripperLeft": -0.178489,
+        "gripperRight": 90.468071
+      },
+      {
+        "time": 28.333333,
+        "left": 0.473638,
+        "right": 0.515113,
+        "gripperLeft": -0.178489,
+        "gripperRight": 90.468071
+      },
+      {
+        "time": 28.666667,
+        "left": 0.477479,
+        "right": 0.634074,
+        "gripperLeft": -0.178489,
+        "gripperRight": 90.468071
+      },
+      {
+        "time": 29.0,
+        "left": 0.476521,
+        "right": 0.691613,
+        "gripperLeft": -0.178489,
+        "gripperRight": 90.468071
+      },
+      {
+        "time": 29.333333,
+        "left": 0.471191,
+        "right": 0.585085,
+        "gripperLeft": -0.178489,
+        "gripperRight": 90.468071
+      },
+      {
+        "time": 29.666667,
+        "left": 0.481262,
+        "right": 0.726225,
+        "gripperLeft": -0.178489,
+        "gripperRight": 90.468071
+      },
+      {
+        "time": 30.0,
+        "left": 0.469999,
+        "right": 0.755094,
+        "gripperLeft": -0.178489,
+        "gripperRight": 90.468071
+      },
+      {
+        "time": 30.333333,
+        "left": 0.461773,
+        "right": 0.63359,
+        "gripperLeft": -0.178489,
+        "gripperRight": 90.468071
+      },
+      {
+        "time": 30.666667,
+        "left": 0.461205,
+        "right": 0.61584,
+        "gripperLeft": -0.178489,
+        "gripperRight": 90.468071
+      },
+      {
+        "time": 31.0,
+        "left": 0.45917,
+        "right": 0.708871,
+        "gripperLeft": -0.178489,
+        "gripperRight": 90.468071
+      },
+      {
+        "time": 31.333333,
+        "left": 0.45904,
+        "right": 0.52405,
+        "gripperLeft": -0.178489,
+        "gripperRight": 90.468071
+      },
+      {
+        "time": 31.666667,
+        "left": 0.458954,
+        "right": 0.508609,
+        "gripperLeft": -0.178489,
+        "gripperRight": 90.468071
+      },
+      {
+        "time": 32.0,
+        "left": 0.461465,
+        "right": 0.663664,
+        "gripperLeft": -0.178489,
+        "gripperRight": 90.468071
+      },
+      {
+        "time": 32.333333,
+        "left": 0.464773,
+        "right": 0.46494,
+        "gripperLeft": -0.178489,
+        "gripperRight": 90.468071
+      },
+      {
+        "time": 32.666667,
+        "left": 0.47101,
+        "right": 0.531375,
+        "gripperLeft": -0.178489,
+        "gripperRight": 90.468071
+      },
+      {
+        "time": 33.0,
+        "left": 0.469337,
+        "right": 0.693661,
+        "gripperLeft": -0.178489,
+        "gripperRight": 90.468071
+      },
+      {
+        "time": 33.333333,
+        "left": 0.466237,
+        "right": 0.622456,
+        "gripperLeft": -0.178489,
+        "gripperRight": 90.468071
+      },
+      {
+        "time": 33.666667,
+        "left": 0.466764,
+        "right": 0.531302,
+        "gripperLeft": -0.178489,
+        "gripperRight": 90.468071
+      },
+      {
+        "time": 34.0,
+        "left": 0.46692,
+        "right": 0.470865,
+        "gripperLeft": -0.178489,
+        "gripperRight": 90.468071
+      },
+      {
+        "time": 34.333333,
+        "left": 0.461324,
+        "right": 0.477526,
+        "gripperLeft": -0.178489,
+        "gripperRight": 90.468071
+      },
+      {
+        "time": 34.666667,
+        "left": 0.457327,
+        "right": 0.476398,
+        "gripperLeft": -0.178489,
+        "gripperRight": 90.468071
+      },
+      {
+        "time": 35.0,
+        "left": 0.461059,
+        "right": 0.469297,
+        "gripperLeft": -0.178489,
+        "gripperRight": 90.468071
+      },
+      {
+        "time": 35.333333,
+        "left": 0.463849,
+        "right": 0.468299,
+        "gripperLeft": -0.178489,
+        "gripperRight": 31.784721
+      },
+      {
+        "time": 35.666667,
+        "left": 0.460907,
+        "right": 0.467637,
+        "gripperLeft": -0.178489,
+        "gripperRight": 1.223006
+      },
+      {
+        "time": 36.0,
+        "left": 0.459123,
+        "right": 0.467623,
+        "gripperLeft": -0.178489,
+        "gripperRight": 0.031992
+      },
+      {
+        "time": 36.333333,
+        "left": 0.458037,
+        "right": 0.466923,
+        "gripperLeft": -0.178489,
+        "gripperRight": -0.013727
+      },
+      {
+        "time": 36.433333,
+        "left": 0.45912,
+        "right": 0.467118,
+        "gripperLeft": -0.178489,
+        "gripperRight": -0.013727
+      }
+    ]
+  },
+  {
+    "id": "example-03",
+    "name": "形状积木嵌入槽位",
+    "nameEn": "Fit a shape block into its matching slot",
+    "category": "精细对准与插接",
+    "categoryEn": "Precise alignment and insertion",
+    "object": "形状积木与拼图板",
+    "objectEn": "Shape block and puzzle board",
+    "duration": 31.433333333333334,
+    "fps": 30.0,
+    "frames": 943,
+    "poster": "/open-data/media/example-03.1f5610cd433c025b.jpg",
+    "cameras": [
+      {
+        "key": "cam_high",
+        "name": "主视角",
+        "nameEn": "Global view",
+        "url": "/open-data/media/example-03-cam_high.ed87c3ff94209dc5.mp4",
+        "width": 1280,
+        "height": 720
+      },
+      {
+        "key": "cam_left_wrist",
+        "name": "左腕视角",
+        "nameEn": "Left wrist view",
+        "url": "/open-data/media/example-03-cam_left_wrist.aa41adb4fc3308ba.mp4",
+        "width": 640,
+        "height": 360
+      },
+      {
+        "key": "cam_right_wrist",
+        "name": "右腕视角",
+        "nameEn": "Right wrist view",
+        "url": "/open-data/media/example-03-cam_right_wrist.215e1fec0fab90ab.mp4",
+        "width": 640,
+        "height": 360
+      }
+    ],
+    "captions": [
+      {
+        "scale": "coarse",
+        "text": "assemble the shape puzzle blocks",
+        "start": 0.0,
+        "end": 31.433333333333334,
+        "language": "original",
+        "translations": {
+          "zh": "拼形状拼图积木",
+          "en": "assemble the shape puzzle blocks"
+        }
+      },
+      {
+        "scale": "medium",
+        "text": "The right arm grasps the green square block on the right side of the table and places it into the green square slot at the upper right corner of the shape puzzle board.",
+        "start": 0.0,
+        "end": 31.433333333333334,
+        "language": "original",
+        "translations": {
+          "zh": "右臂抓取桌上右侧的绿色方形积木并放入形状拼图板右上角的绿色方形槽",
+          "en": "The right arm grasps the green square block on the right side of the table and places it into the green square slot at the upper right corner of the shape puzzle board."
+        }
+      },
+      {
+        "scale": "fine",
+        "text": "The right arm reaches toward the green square block on the right side of the table, closes the gripper to grasp the round knob on top, and lifts it, while the left arm simultaneously moves forward and hovers above the puzzle board.",
+        "start": 0.0,
+        "end": 11.9,
+        "language": "original",
+        "translations": {
+          "zh": "右臂伸向桌上右侧的绿色方形积木，合爪夹住其顶部圆钮并抬起，左臂同时前移悬停在拼图板上方",
+          "en": "The right arm reaches toward the green square block on the right side of the table, closes the gripper to grasp the round knob on top, and lifts it, while the left arm simultaneously moves forward and hovers above the puzzle board."
+        }
+      },
+      {
+        "scale": "fine",
+        "text": "The right arm moves the green square block to the green square slot at the upper right corner of the puzzle board, aligns and lowers it, presses it into place multiple times, then opens the gripper to release, and then briefly retracts.",
+        "start": 11.9,
+        "end": 31.433333333333334,
+        "language": "original",
+        "translations": {
+          "zh": "右臂持绿色方形积木移至拼图板右上角的绿色方形槽，对齐下放并多次按压到位后开爪释放，随后短暂收回",
+          "en": "The right arm moves the green square block to the green square slot at the upper right corner of the puzzle board, aligns and lowers it, presses it into place multiple times, then opens the gripper to release, and then briefly retracts."
+        }
+      }
+    ],
+    "trajectory": [
+      {
+        "time": 0.0,
+        "left": 0.399075,
+        "right": 0.398222,
+        "gripperLeft": -0.096074,
+        "gripperRight": -0.178489
+      },
+      {
+        "time": 0.333333,
+        "left": 0.399448,
+        "right": 0.398772,
+        "gripperLeft": -0.096074,
+        "gripperRight": -0.178489
+      },
+      {
+        "time": 0.666667,
+        "left": 0.399968,
+        "right": 0.400092,
+        "gripperLeft": -0.096074,
+        "gripperRight": -0.178489
+      },
+      {
+        "time": 1.0,
+        "left": 0.399627,
+        "right": 0.403634,
+        "gripperLeft": -0.096074,
+        "gripperRight": -0.178489
+      },
+      {
+        "time": 1.333333,
+        "left": 0.410572,
+        "right": 0.4087,
+        "gripperLeft": -0.096074,
+        "gripperRight": -0.178489
+      },
+      {
+        "time": 1.666667,
+        "left": 0.429933,
+        "right": 0.411426,
+        "gripperLeft": -0.096074,
+        "gripperRight": -0.178489
+      },
+      {
+        "time": 2.0,
+        "left": 0.442571,
+        "right": 0.413414,
+        "gripperLeft": -0.096074,
+        "gripperRight": -0.178489
+      },
+      {
+        "time": 2.333333,
+        "left": 0.457453,
+        "right": 0.413994,
+        "gripperLeft": -0.096074,
+        "gripperRight": -0.178489
+      },
+      {
+        "time": 2.666667,
+        "left": 0.473926,
+        "right": 0.414565,
+        "gripperLeft": -0.096074,
+        "gripperRight": -0.178489
+      },
+      {
+        "time": 3.0,
+        "left": 0.473636,
+        "right": 0.408748,
+        "gripperLeft": -0.077769,
+        "gripperRight": -0.178489
+      },
+      {
+        "time": 3.333333,
+        "left": 0.475074,
+        "right": 0.406798,
+        "gripperLeft": -0.077769,
+        "gripperRight": -0.178489
+      },
+      {
+        "time": 3.666667,
+        "left": 0.471208,
+        "right": 0.407426,
+        "gripperLeft": -0.077769,
+        "gripperRight": -0.178489
+      },
+      {
+        "time": 4.0,
+        "left": 0.471929,
+        "right": 0.406896,
+        "gripperLeft": -0.077769,
+        "gripperRight": -0.178489
+      },
+      {
+        "time": 4.333333,
+        "left": 0.472648,
+        "right": 0.418601,
+        "gripperLeft": -0.086921,
+        "gripperRight": -0.178489
+      },
+      {
+        "time": 4.666667,
+        "left": 0.469068,
+        "right": 0.438001,
+        "gripperLeft": -0.086921,
+        "gripperRight": -0.160168
+      },
+      {
+        "time": 5.0,
+        "left": 0.470682,
+        "right": 0.451695,
+        "gripperLeft": -0.086921,
+        "gripperRight": -0.169328
+      },
+      {
+        "time": 5.333333,
+        "left": 0.472316,
+        "right": 0.453286,
+        "gripperLeft": -0.086921,
+        "gripperRight": -0.160168
+      },
+      {
+        "time": 5.666667,
+        "left": 0.471877,
+        "right": 0.451466,
+        "gripperLeft": -0.086921,
+        "gripperRight": -0.160168
+      },
+      {
+        "time": 6.0,
+        "left": 0.471346,
+        "right": 0.451653,
+        "gripperLeft": -0.086921,
+        "gripperRight": -0.160168
+      },
+      {
+        "time": 6.333333,
+        "left": 0.470559,
+        "right": 0.448954,
+        "gripperLeft": -0.086921,
+        "gripperRight": -0.160168
+      },
+      {
+        "time": 6.666667,
+        "left": 0.470065,
+        "right": 0.449488,
+        "gripperLeft": -0.086921,
+        "gripperRight": -0.160168
+      },
+      {
+        "time": 7.0,
+        "left": 0.470176,
+        "right": 0.451825,
+        "gripperLeft": -0.086921,
+        "gripperRight": 3.751154
+      },
+      {
+        "time": 7.333333,
+        "left": 0.469563,
+        "right": 0.451763,
+        "gripperLeft": -0.086921,
+        "gripperRight": 12.158185
+      },
+      {
+        "time": 7.666667,
+        "left": 0.469445,
+        "right": 0.453769,
+        "gripperLeft": -0.086921,
+        "gripperRight": 18.013098
+      },
+      {
+        "time": 8.0,
+        "left": 0.469997,
+        "right": 0.456486,
+        "gripperLeft": -0.086921,
+        "gripperRight": 21.175413
+      },
+      {
+        "time": 8.333333,
+        "left": 0.47024,
+        "right": 0.455842,
+        "gripperLeft": -0.086921,
+        "gripperRight": 30.874184
+      },
+      {
+        "time": 8.666667,
+        "left": 0.470447,
+        "right": 0.456803,
+        "gripperLeft": -0.086921,
+        "gripperRight": 37.785004
+      },
+      {
+        "time": 9.0,
+        "left": 0.470826,
+        "right": 0.456646,
+        "gripperLeft": -0.086921,
+        "gripperRight": 43.102768
+      },
+      {
+        "time": 9.333333,
+        "left": 0.471432,
+        "right": 0.456441,
+        "gripperLeft": -0.086921,
+        "gripperRight": 45.049469
+      },
+      {
+        "time": 9.666667,
+        "left": 0.47221,
+        "right": 0.456698,
+        "gripperLeft": -0.086921,
+        "gripperRight": 46.586445
+      },
+      {
+        "time": 10.0,
+        "left": 0.472559,
+        "right": 0.456771,
+        "gripperLeft": -0.086921,
+        "gripperRight": 57.70866
+      },
+      {
+        "time": 10.333333,
+        "left": 0.474497,
+        "right": 0.457922,
+        "gripperLeft": -0.086921,
+        "gripperRight": 77.51516
+      },
+      {
+        "time": 10.666667,
+        "left": 0.478495,
+        "right": 0.46157,
+        "gripperLeft": -0.086921,
+        "gripperRight": 86.897408
+      },
+      {
+        "time": 11.0,
+        "left": 0.48007,
+        "right": 0.461656,
+        "gripperLeft": -0.086921,
+        "gripperRight": 86.897408
+      },
+      {
+        "time": 11.333333,
+        "left": 0.48212,
+        "right": 0.459913,
+        "gripperLeft": -0.086921,
+        "gripperRight": 86.897408
+      },
+      {
+        "time": 11.666667,
+        "left": 0.487639,
+        "right": 0.461226,
+        "gripperLeft": -0.086921,
+        "gripperRight": 86.897408
+      },
+      {
+        "time": 12.0,
+        "left": 0.507417,
+        "right": 0.47472,
+        "gripperLeft": -0.096074,
+        "gripperRight": 86.897408
+      },
+      {
+        "time": 12.333333,
+        "left": 0.531123,
+        "right": 0.487362,
+        "gripperLeft": -0.086921,
+        "gripperRight": 86.897408
+      },
+      {
+        "time": 12.666667,
+        "left": 0.554251,
+        "right": 0.497751,
+        "gripperLeft": -0.086921,
+        "gripperRight": 86.897408
+      },
+      {
+        "time": 13.0,
+        "left": 0.566378,
+        "right": 0.503076,
+        "gripperLeft": -0.086921,
+        "gripperRight": 86.897408
+      },
+      {
+        "time": 13.333333,
+        "left": 0.571977,
+        "right": 0.513018,
+        "gripperLeft": -0.086921,
+        "gripperRight": 86.897408
+      },
+      {
+        "time": 13.666667,
+        "left": 0.579637,
+        "right": 0.523832,
+        "gripperLeft": -0.086921,
+        "gripperRight": 86.897408
+      },
+      {
+        "time": 14.0,
+        "left": 0.584081,
+        "right": 0.533371,
+        "gripperLeft": -0.086921,
+        "gripperRight": 86.897408
+      },
+      {
+        "time": 14.333333,
+        "left": 0.575553,
+        "right": 0.54198,
+        "gripperLeft": -0.086921,
+        "gripperRight": 86.897408
+      },
+      {
+        "time": 14.666667,
+        "left": 0.573495,
+        "right": 0.553487,
+        "gripperLeft": -0.086921,
+        "gripperRight": 86.897408
+      },
+      {
+        "time": 15.0,
+        "left": 0.57256,
+        "right": 0.556375,
+        "gripperLeft": -0.086921,
+        "gripperRight": 86.897408
+      },
+      {
+        "time": 15.333333,
+        "left": 0.573995,
+        "right": 0.556136,
+        "gripperLeft": -0.086921,
+        "gripperRight": 86.897408
+      },
+      {
+        "time": 15.666667,
+        "left": 0.573188,
+        "right": 0.560808,
+        "gripperLeft": -0.086921,
+        "gripperRight": 86.897408
+      },
+      {
+        "time": 16.0,
+        "left": 0.572751,
+        "right": 0.574553,
+        "gripperLeft": -0.086921,
+        "gripperRight": 86.908066
+      },
+      {
+        "time": 16.333333,
+        "left": 0.572488,
+        "right": 0.584931,
+        "gripperLeft": -0.086921,
+        "gripperRight": 86.908066
+      },
+      {
+        "time": 16.666667,
+        "left": 0.570883,
+        "right": 0.587849,
+        "gripperLeft": -0.086921,
+        "gripperRight": 86.908066
+      },
+      {
+        "time": 17.0,
+        "left": 0.57106,
+        "right": 0.592779,
+        "gripperLeft": -0.086921,
+        "gripperRight": 86.908066
+      },
+      {
+        "time": 17.333333,
+        "left": 0.569824,
+        "right": 0.595455,
+        "gripperLeft": -0.086921,
+        "gripperRight": 86.908066
+      },
+      {
+        "time": 17.666667,
+        "left": 0.568372,
+        "right": 0.595475,
+        "gripperLeft": -0.086921,
+        "gripperRight": 86.908066
+      },
+      {
+        "time": 18.0,
+        "left": 0.567132,
+        "right": 0.596734,
+        "gripperLeft": -0.086921,
+        "gripperRight": 86.908066
+      },
+      {
+        "time": 18.333333,
+        "left": 0.566708,
+        "right": 0.602009,
+        "gripperLeft": -0.086921,
+        "gripperRight": 86.908066
+      },
+      {
+        "time": 18.666667,
+        "left": 0.566022,
+        "right": 0.606585,
+        "gripperLeft": -0.086921,
+        "gripperRight": 86.908066
+      },
+      {
+        "time": 19.0,
+        "left": 0.565472,
+        "right": 0.607356,
+        "gripperLeft": -0.086921,
+        "gripperRight": 86.908066
+      },
+      {
+        "time": 19.333333,
+        "left": 0.564693,
+        "right": 0.604961,
+        "gripperLeft": -0.086921,
+        "gripperRight": 86.908066
+      },
+      {
+        "time": 19.666667,
+        "left": 0.564648,
+        "right": 0.605708,
+        "gripperLeft": -0.086921,
+        "gripperRight": 86.908066
+      },
+      {
+        "time": 20.0,
+        "left": 0.564663,
+        "right": 0.606317,
+        "gripperLeft": -0.086921,
+        "gripperRight": 86.908066
+      },
+      {
+        "time": 20.333333,
+        "left": 0.563816,
+        "right": 0.604193,
+        "gripperLeft": -0.086921,
+        "gripperRight": 86.908066
+      },
+      {
+        "time": 20.666667,
+        "left": 0.562863,
+        "right": 0.604034,
+        "gripperLeft": -0.086921,
+        "gripperRight": 86.908066
+      },
+      {
+        "time": 21.0,
+        "left": 0.5627,
+        "right": 0.603627,
+        "gripperLeft": -0.086921,
+        "gripperRight": 86.908066
+      },
+      {
+        "time": 21.333333,
+        "left": 0.564395,
+        "right": 0.606104,
+        "gripperLeft": -0.086921,
+        "gripperRight": 86.908066
+      },
+      {
+        "time": 21.666667,
+        "left": 0.56317,
+        "right": 0.602409,
+        "gripperLeft": -0.086921,
+        "gripperRight": 86.908066
+      },
+      {
+        "time": 22.0,
+        "left": 0.564669,
+        "right": 0.602051,
+        "gripperLeft": -0.086921,
+        "gripperRight": 86.908066
+      },
+      {
+        "time": 22.333333,
+        "left": 0.565202,
+        "right": 0.602741,
+        "gripperLeft": -0.086921,
+        "gripperRight": 86.908066
+      },
+      {
+        "time": 22.666667,
+        "left": 0.565478,
+        "right": 0.600452,
+        "gripperLeft": -0.086921,
+        "gripperRight": 86.908066
+      },
+      {
+        "time": 23.0,
+        "left": 0.564957,
+        "right": 0.596009,
+        "gripperLeft": -0.086921,
+        "gripperRight": 86.908066
+      },
+      {
+        "time": 23.333333,
+        "left": 0.565777,
+        "right": 0.594012,
+        "gripperLeft": -0.086921,
+        "gripperRight": 86.908066
+      },
+      {
+        "time": 23.666667,
+        "left": 0.56626,
+        "right": 0.591435,
+        "gripperLeft": -0.086921,
+        "gripperRight": 86.908066
+      },
+      {
+        "time": 24.0,
+        "left": 0.567113,
+        "right": 0.592462,
+        "gripperLeft": -0.086921,
+        "gripperRight": 86.908066
+      },
+      {
+        "time": 24.333333,
+        "left": 0.567016,
+        "right": 0.593823,
+        "gripperLeft": -0.086921,
+        "gripperRight": 86.918724
+      },
+      {
+        "time": 24.666667,
+        "left": 0.568494,
+        "right": 0.596665,
+        "gripperLeft": -0.086921,
+        "gripperRight": 86.918724
+      },
+      {
+        "time": 25.0,
+        "left": 0.569217,
+        "right": 0.599184,
+        "gripperLeft": -0.086921,
+        "gripperRight": 86.918724
+      },
+      {
+        "time": 25.333333,
+        "left": 0.569634,
+        "right": 0.599259,
+        "gripperLeft": -0.086921,
+        "gripperRight": 86.918724
+      },
+      {
+        "time": 25.666667,
+        "left": 0.570212,
+        "right": 0.600734,
+        "gripperLeft": -0.086921,
+        "gripperRight": 86.918724
+      },
+      {
+        "time": 26.0,
+        "left": 0.570022,
+        "right": 0.601371,
+        "gripperLeft": -0.086921,
+        "gripperRight": 86.918724
+      },
+      {
+        "time": 26.333333,
+        "left": 0.57041,
+        "right": 0.601877,
+        "gripperLeft": -0.086921,
+        "gripperRight": 86.918724
+      },
+      {
+        "time": 26.666667,
+        "left": 0.57106,
+        "right": 0.603981,
+        "gripperLeft": -0.086921,
+        "gripperRight": 86.929382
+      },
+      {
+        "time": 27.0,
+        "left": 0.571692,
+        "right": 0.604627,
+        "gripperLeft": -0.086921,
+        "gripperRight": 86.929382
+      },
+      {
+        "time": 27.333333,
+        "left": 0.573141,
+        "right": 0.605445,
+        "gripperLeft": -0.086921,
+        "gripperRight": 82.839516
+      },
+      {
+        "time": 27.666667,
+        "left": 0.572479,
+        "right": 0.603662,
+        "gripperLeft": -0.086921,
+        "gripperRight": 33.540985
+      },
+      {
+        "time": 28.0,
+        "left": 0.572602,
+        "right": 0.602055,
+        "gripperLeft": -0.086921,
+        "gripperRight": 0.387905
+      },
+      {
+        "time": 28.333333,
+        "left": 0.572681,
+        "right": 0.597761,
+        "gripperLeft": -0.086921,
+        "gripperRight": -0.041169
+      },
+      {
+        "time": 28.666667,
+        "left": 0.550638,
+        "right": 0.566024,
+        "gripperLeft": -0.096074,
+        "gripperRight": -0.068617
+      },
+      {
+        "time": 29.0,
+        "left": 0.528569,
+        "right": 0.539861,
+        "gripperLeft": -0.059467,
+        "gripperRight": -0.077769
+      },
+      {
+        "time": 29.333333,
+        "left": 0.500584,
+        "right": 0.50966,
+        "gripperLeft": -0.086921,
+        "gripperRight": -0.077769
+      },
+      {
+        "time": 29.666667,
+        "left": 0.464395,
+        "right": 0.471139,
+        "gripperLeft": -0.096074,
+        "gripperRight": -0.077769
+      },
+      {
+        "time": 30.0,
+        "left": 0.430756,
+        "right": 0.442953,
+        "gripperLeft": -0.096074,
+        "gripperRight": -0.086921
+      },
+      {
+        "time": 30.333333,
+        "left": 0.410037,
+        "right": 0.425556,
+        "gripperLeft": -0.096074,
+        "gripperRight": -0.086921
+      },
+      {
+        "time": 30.666667,
+        "left": 0.395528,
+        "right": 0.412909,
+        "gripperLeft": -0.096074,
+        "gripperRight": -0.086921
+      },
+      {
+        "time": 31.0,
+        "left": 0.399763,
+        "right": 0.411569,
+        "gripperLeft": -0.096074,
+        "gripperRight": -0.086921
+      },
+      {
+        "time": 31.333333,
+        "left": 0.399595,
+        "right": 0.411773,
+        "gripperLeft": -0.096074,
+        "gripperRight": -0.086921
+      },
+      {
+        "time": 31.4,
+        "left": 0.400176,
+        "right": 0.412398,
+        "gripperLeft": -0.096074,
+        "gripperRight": -0.086921
+      }
+    ]
+  }
+]
