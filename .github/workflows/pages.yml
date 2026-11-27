@@ -1,0 +1,43 @@
+name: Publish static page
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check static entry files
+        run: |
+          test -f index.html
+          test -f .nojekyll
+          test -f open-data/overview.json
+          test -f open-data/examples.json
+          test -f open-data/manual/annotation-guide.zh.html
+          test -f open-data/manual/annotation-guide.en.html
+          test -f open-source/THIRD_PARTY_NOTICES.txt
+          test ! -d frontend
+          test ! -d backend
+          test ! -d node_modules
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: .
+      - name: Publish
+        id: deployment
+        uses: actions/deploy-pages@v4
