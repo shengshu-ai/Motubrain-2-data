@@ -17,7 +17,7 @@ Published by GensPI Technology. This is the first open release in a 1,000-hour o
 
 Datasets: https://huggingface.co/datasets/GensPI/Motubrain-Astribot-S1 and https://modelscope.cn/datasets/GensPI/Motubrain-Astribot-S1
 
-Models: https://huggingface.co/collections/GensPI/motubrain-20
+Models: https://huggingface.co/GensPI
 
 Model code: https://github.com/shengshu-ai/Motubrain-2.0/
 
