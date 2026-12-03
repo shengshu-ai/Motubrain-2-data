@@ -1,4 +1,4 @@
-import{c as n}from"./arrow-up-right-DF3G31_z.js";/**
+import{c as n}from"./arrow-up-right-Djbhwq9k.js";/**
  * @license lucide-vue-next v0.577.0 - ISC
  *
  * This source code is licensed under the ISC license.
